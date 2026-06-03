@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">X-Ray diagnostic</string>
+    <string name="SetParam">Установить параметры</string>
+    <string name="ReadParam">Прочитать</string>
+    <string name="SetTime">Установить время</string>
+    <string name="kV">Задать kV</string>
+    <string name="MA">Задать mA</string>
+    <string name="SetTime_">Установить</string>
+    <string name="Reset">Сбросить ошибки</string>
+    <string name="HIGHKVMA">выше порогового значения</string>
+    <string name="LOWKVMA">ниже порогового значения</string>
+    <string name="ON_OFF">Вкл/выкл</string>
+    <string name="HEAT_STATE">Состояние прогрева</string>
+    <string name="TEMPVAL">Температура:</string>
+    <string name="TEMP">вне рабочих значений</string>
+    <string name="ResErrors">Стереть ошибки</string>
+    <string name="TvMain">Тут будет что-то выводиться</string>
+    <string name="SetHeat">Установить прогрев</string>
+    <string name="TvWatchdog">Текущий таймер:</string>
+    <string name="SetWatchdog">Задать Задержку в секундах (1-59)</string>
+    <string name="OffWd">Выключить таймер</string>
+    <string name="OnWd">Включить таймер</string>
+    <string-array name="HeatModes">
+        <item>Мгновенный</item>
+        <item>Быстрый</item>
+        <item>Средний</item>
+        <item>Медленный</item>
+    </string-array>
+</resources>

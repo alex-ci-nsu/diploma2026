@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:gravity="center_vertical">
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="290dp"
+        android:orientation="horizontal"
+        >
+
+        <Space
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.1" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="300dp"
+            android:orientation="vertical"
+            android:layout_weight="1">
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.16"/>
+
+            <Button
+                android:id="@+id/btnSetParam"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:textSize="14dp"
+                android:background="@drawable/button_param"
+                android:text="@string/SetParam" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.2" />
+
+            <Button
+                android:id="@+id/btnSetTime"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:textSize="14dp"
+                android:background="@drawable/button_param"
+                android:text="@string/SetTime" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.7" />
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="300dp"
+            android:orientation="vertical"
+            android:layout_weight="2"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:id="@+id/tvI1"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:gravity="center_horizontal|center_vertical"
+                android:padding="10dp"
+                android:text="В РАБОТЕ"
+                android:textSize="38sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/lcd_nova2"
+                android:layout_weight="1"
+                android:textColor="@color/slate_grey"/>
+
+            <TextView
+                android:id="@+id/tvI2"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:text="ПРОГРЕВ"
+                android:gravity="center_horizontal|center_vertical"
+                android:padding="10dp"
+                android:textSize="38sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/lcd_nova2"
+                android:layout_weight="1"
+                android:textColor="@color/slate_grey"/>
+
+
+
+            <TextView
+                android:id="@+id/tvI3"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:text="ВЫКЛЮЧЕН"
+                android:gravity="center_horizontal|center_vertical"
+                android:padding="10dp"
+                android:textSize="38sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/lcd_nova2"
+                android:layout_weight="1"
+                android:textColor="@color/slate_grey"/>
+
+            <Button
+                android:id="@+id/btnGetStatus"
+                android:layout_width="177dp"
+                android:layout_height="0dp"
+                android:layout_weight="0.8"
+                android:textSize="14dp"
+                android:background="@drawable/button_update"
+                android:text="Обновить состояние" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.3"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="300dp"
+            android:orientation="vertical"
+            android:layout_weight="1">
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.16"/>
+
+            <Button
+                android:id="@+id/btnSetHeat"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:textSize="14dp"
+                android:background="@drawable/button_param"
+                android:text="@string/SetHeat" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.2" />
+
+            <Button
+                android:id="@+id/btnSetWatchdog"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:textSize="14dp"
+                android:text="Установить сторожевой таймер"
+                android:background="@drawable/button_param" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.7" />
+
+        </LinearLayout>
+
+        <Space
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.1" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_horizontal">
+
+
+        <Button
+            android:id="@+id/btnErrors"
+            android:layout_width="177dp"
+            android:layout_height="50dp"
+            android:textSize="14dp"
+            android:background="@drawable/button_error"
+            android:text="@string/ResErrors"/>
+
+
+    </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="15dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+
+        <Button
+            android:id="@+id/btnStop"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:textSize="20dp"
+            android:text="Стоп"
+            android:background="@drawable/button_stop" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="0.3" />
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:textSize="20dp"
+            android:text="Старт"
+            android:background="@drawable/button_start" />
+
+    </LinearLayout>
+
+</LinearLayout>

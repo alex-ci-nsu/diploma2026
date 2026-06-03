@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal|center_vertical"
+    android:orientation="vertical"
+    android:padding="5dp">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Выберите метод прогрева:"
+        android:textSize="30sp"/>
+
+    <Spinner
+        android:id="@+id/HeatList"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+        <!--android:theme="@style/Spinner" /-->
+
+    <CheckBox
+        android:id="@+id/GetHeatAuto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Автовыбор прогрева"
+        android:textSize="24sp" />
+
+    <Button
+        android:id="@+id/btnGetHeatMode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Обновить"
+        android:textSize="35sp"
+        android:background="@drawable/button_param" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="10dp" />
+
+    <Button
+        android:id="@+id/btnSetHeatMode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Установить прогрев"
+        android:textSize="35sp"
+        android:background="@drawable/button_param" />
+
+</LinearLayout>
